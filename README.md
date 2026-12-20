@@ -2,7 +2,7 @@
 
 **A simple toolkit for Angular Reactive Forms, to build scalable, type-safe and dynamic forms.**
 
-Project Documentation Website: [https://syncrea.github.io/ng-rfx/]
+Project Documentation Website: [https://ng-rfx.syncrea.ch/]
 
 ## Reduce the complexity of your form implementations
 

@@ -4,7 +4,7 @@
   "license": "MIT",
   "scripts": {
     "build-lib": "nx build rfx-lib",
-    "build-docs": "nx run rfx-docs:build:production --baseHref=/ng-rfx/"
+    "build-docs": "nx run rfx-docs:build:production --baseHref=/"
   },
   "private": true,
   "dependencies": {
